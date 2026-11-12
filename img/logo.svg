@@ -1,0 +1,7 @@
+<svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+  <rect width="140" height="140" rx="20" fill="#2E7D32"/>
+  <circle cx="70" cy="65" r="38" fill="#FFFFFF"/>
+  <path d="M70 30C48 45 43 65 52 88C66 82 73 66 70 30Z" fill="#F9A825"/>
+  <path d="M72 31C96 47 101 68 90 89C78 83 69 65 72 31Z" fill="#2E7D32"/>
+  <text x="70" y="123" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">FD</text>
+</svg>
