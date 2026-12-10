@@ -1,0 +1,1 @@
+FarmersDevs: verificacion de configuracion local y conexion remota para la evidencia GA7-220501096-AA1-EV04.
