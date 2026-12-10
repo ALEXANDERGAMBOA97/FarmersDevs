@@ -1,0 +1,10 @@
+plugins { id 'application' }
+repositories { mavenCentral() }
+dependencies {
+    implementation 'org.openjfx:javafx-base:21.0.6:win'
+    implementation 'org.openjfx:javafx-graphics:21.0.6:win'
+    implementation 'org.openjfx:javafx-controls:21.0.6:win'
+}
+application { mainClass = 'co.farmersdevs.desktop.IniciarEscritorio' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

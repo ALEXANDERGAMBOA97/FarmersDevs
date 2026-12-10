@@ -1,0 +1,8 @@
+Estado de la correccion GA7-220501096-AA3-EV01
+
+- Web: dos pruebas automaticas exitosas con H2.
+- MySQL: registro HTTP 201 y consulta de la fila en la base local aislada.
+- Escritorio: ventana JavaFX abierta y consulta HTTP 200 mostrada en pantalla.
+- Android: compilacion assembleDebug exitosa; falta probar el APK en un emulador.
+- Repositorio: enlace de referencia incluido; la correccion no se ha publicado en GitHub.
+- Diseño: documentos anteriores anexos como antecedentes.
